@@ -1,0 +1,547 @@
+@font-face {
+    font-family: 'YeogiOttaeJalnan';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR&display=swap');
+
+.font01{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 36px;
+    letter-spacing: 0px;
+    line-height: 40px;
+}
+.font02{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 24px;
+    letter-spacing: 0px;
+    line-height: 33px;
+}
+.font03{
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 16px;
+    letter-spacing: -1px;
+    line-height: 23px;
+    font-weight: 600;
+}
+.font04{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 24px;
+    letter-spacing: 0px;
+    line-height: 33px;
+}
+.font05{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 14px;
+    letter-spacing: -1pxpx;
+    line-height: 17px;
+}
+.font06{
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 14px;
+    letter-spacing: -1px;
+    line-height: 20px;
+    font-weight: 600;
+}
+.font07{
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 13px;
+    letter-spacing: -1px;
+    line-height: 18px;
+    font-weight: 400;
+}
+
+/* 전체 공통 항목 */
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+/* 인덱스 페이지 스타일 항목 */
+video{
+    position: absolute;
+    min-width: 100%;
+    min-height: 100vh;
+    z-index: 1;
+}
+.top{
+    position: absolute;
+    z-index: 10;
+    min-width: 100%;
+    min-height: 100vh;
+}
+.top > a{
+    display: block;
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 서브 페이지 스타일 항목 */
+/* 1번 박스 : 시크릿쥬쥬소개 */
+.b01{
+    width: 100%;
+    height: 626px;
+    background-image: url(img/b01_bg.png);
+}
+.b01_01{
+    color: white;
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.245));
+    text-align: center;
+    padding-top: 54px;
+    padding-bottom: 20px;
+}
+.b01_02{
+    color: white;
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.245));
+    text-align: center;
+}
+.b01_03{
+    text-align: center;
+    height: 174px;
+    padding-top: 9px;
+}
+.b01_04{
+    width: 350px;
+    height: 237px;
+    background-color: white;
+    border-radius: 19px;
+    border: 2px solid #F79FC8;
+    margin: auto;
+}
+.b01_04_01{
+    width: 296px;
+    margin: auto;
+    text-align: center;
+    color: #303030;
+    padding-top: 18px;
+}
+.b01_04_02{
+    width: 296px;
+    margin: auto;
+    text-align: center;
+    padding-top: 7px;
+}
+.b01_04_03{
+    width: 296px;
+    margin: auto;
+    text-align: center;
+    color: #303030;
+    padding-top: 8px;
+}
+
+/* 2번 박스 : 시크릿쥬쥬 동영상 소개 */
+.b02{
+    width: 100%;
+    height: 573px;
+    background-image: url(img/b02_bg.png);
+}
+.b02_01{
+    height: 196px;
+    padding-top: 40px;
+    text-align: center;
+}
+.b02_02{
+    color: white;
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.245));
+    text-align: center;
+    padding-top: 39px;
+}
+.b02_03{
+    border-bottom: 1px solid white;
+    padding-top: 15px;
+    width: 42px;
+    margin: auto;
+}
+.b02_04{
+    padding-top: 15px;
+    color: white;
+    text-align: center;
+    width: 320px;
+    margin: auto;
+}
+
+/* 3번 박스 : 쥬쥬소개 */
+.b03{
+    width: 100%;
+    height: 672px;
+    background-image: url(img/b03_bg.png);
+    position: relative;
+    padding-top: 25px;;
+}
+.b03_01{
+    width: 213px;
+    height: 102.38px;
+    background-image: url(img/b03_a.png);
+    text-align: center;
+    padding-top: 8px;
+    color: white;
+    margin-bottom:6px;
+}
+.b03_02{
+    border-radius: 22px;
+    border: 3px solid #95D9EA;
+    width: 344px;
+    height: 458px;
+    background-color: white;
+}
+.b03_02_01{
+    padding-left: 17px;
+    padding-top: 14px;
+}
+.b03_02_02{
+    padding-left: 17px;
+    padding-top: 3px;
+    color: #74D0E6;
+}
+.b03_02_03{
+    padding-left: 17px;
+    padding-top: 6px;
+    color: #F79FC8;
+}
+.b03_02_04{
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+.b03_02_05{
+    padding-left: 17px;
+    padding-top: 12px;
+    color: #F79FC8;
+}
+.b03_02_06{
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+.b03_02_07{
+    padding-left: 17px;
+    padding-top: 14px;
+    width: 168px;
+    color: #090909;
+}
+.b03_03{
+    width: 208px;
+    height: 617px;
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+}
+.centerBox {
+    width: 344px;
+    margin:0 auto;
+}
+
+/* 4번 박스 : 마고소개 */
+.b04{
+    width: 100%;
+    height: 672px;
+    background-image: url(img/b04_bg.png);
+    position: relative;
+    padding-top: 25px;
+}
+
+.b04_01 {
+    width: 213px;
+    height: 102.38px;
+    background-image: url(img/b04_a.png);
+    text-align: center;
+    padding-top: 8px;
+    color: white;
+}
+
+.b04_02 {
+    border-radius: 22px;
+    border: 3px solid #F79FC8;
+    width: 344px;
+    height: 458px;
+    background-color: white;
+}
+
+.b04_02_01 {
+    padding-left: 17px;
+    padding-top: 14px;
+}
+
+.b04_02_02 {
+    padding-left: 17px;
+    padding-top: 3px;
+    color: #F79FC8;
+}
+
+.b04_02_03 {
+    padding-left: 17px;
+    padding-top: 6px;
+    color: #74D0E6;
+}
+
+.b04_02_04 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b04_02_05 {
+    padding-left: 17px;
+    padding-top: 12px;
+    color: #74D0E6;
+}
+
+.b04_02_06 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b04_02_07 {
+    padding-left: 17px;
+    padding-top: 8px;
+    width: 175px;
+    color: #090909;
+}
+
+.b04_03 {
+    width: 211px;
+    height: 635px;
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+}
+
+
+/* 5번 박스 : 베키소개 */
+.b05 {
+    width: 100%;
+    height: 672px;
+    background-image: url(img/b03_bg.png);
+    position: relative;
+    padding-top: 25px;
+}
+
+.b05_01 {
+    width: 213px;
+    height: 102.38px;
+    background-image: url(img/b03_a.png);
+    text-align: center;
+    padding-top: 8px;
+    color: white;
+}
+
+.b05_02 {
+    border-radius: 22px;
+    border: 3px solid #95D9EA;
+    width: 344px;
+    height: 458px;
+    background-color: white;
+}
+
+.b05_02_01 {
+    padding-left: 17px;
+    padding-top: 14px;
+}
+
+.b05_02_02 {
+    padding-left: 17px;
+    padding-top: 3px;
+    color: #74D0E6;
+}
+
+.b05_02_03 {
+    padding-left: 17px;
+    padding-top: 6px;
+    color: #F79FC8;
+}
+
+.b05_02_04 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b05_02_05 {
+    padding-left: 17px;
+    padding-top: 12px;
+    color: #F79FC8;
+}
+
+.b05_02_06 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b05_02_07 {
+    padding-left: 17px;
+    padding-top: 14px;
+    width: 168px;
+    color: #090909;
+}
+
+.b05_03 {
+    width: 211px;
+    height: 630px;
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+}
+/* 6번 박스 : 리나소개 */
+.b06 {
+    width: 100%;
+    height: 672px;
+    background-image: url(img/b04_bg.png);
+    position: relative;
+    padding-top: 25px;
+}
+
+.b06_01 {
+    width: 213px;
+    height: 102.38px;
+    background-image: url(img/b04_a.png);
+    text-align: center;
+    padding-top: 8px;
+    color: white;
+}
+
+.b06_02 {
+    border-radius: 22px;
+    border: 3px solid #F79FC8;
+    width: 344px;
+    height: 458px;
+    background-color: white;
+}
+
+.b06_02_01 {
+    padding-left: 17px;
+    padding-top: 14px;
+}
+
+.b06_02_02 {
+    padding-left: 17px;
+    padding-top: 3px;
+    color: #F79FC8;
+}
+
+.b06_02_03 {
+    padding-left: 17px;
+    padding-top: 6px;
+    color: #74D0E6;
+}
+
+.b06_02_04 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b06_02_05 {
+    padding-left: 17px;
+    padding-top: 12px;
+    color: #74D0E6;
+}
+
+.b06_02_06 {
+    padding-left: 17px;
+    padding-top: 1px;
+    color: #090909;
+}
+
+.b06_02_07 {
+    padding-left: 17px;
+    padding-top: 14px;
+    width: 168px;
+    color: #090909;
+}
+
+.b06_03 {
+    width: 250px;
+    height: 615px;
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 0;
+}
+
+/* 7번 박스 : 유튜브 4컷 소개 */
+.b07{width: 100%;
+    height: 960px;
+    background-color: #66BBD0;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.b07_title{
+    color: white;
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.25));
+}
+
+.b07 img {
+    width: 330px;
+    margin-top: 18px;
+}
+
+.font06 {
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+/* 8번 박스 : 인스타그램 */
+.b08{width: 100%;
+    background-color: #F79FC8;
+}
+
+.b08_img {
+    width: 330px;
+    margin-top: 18px;
+}
+
+.b08_title{
+    color: #ffffff;
+    filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.25));
+}
+
+.hLine {
+    width: 42px;
+    height: 1px;
+    background-color: #ffffff;
+    margin: 16px auto;
+}
+
+.b07 .font03 {
+    color: white;
+}
+.b08 .centerBox {
+    position: relative;
+    height: 162px;
+}
+.b08_left{
+    position: absolute;
+    left:-30px;
+    bottom:0;
+}
+.b08_right {
+    width: 165px;
+    margin-left: 150px;
+    padding-top:20px;
+}
+.b08 .font02 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.instagram {
+    position: relative;
+    margin-top: 5px;;
+}
+.font03.instaText {
+    position: absolute;
+    left:36px;
+    top:4px;
+    font-size: 14px;
+}
